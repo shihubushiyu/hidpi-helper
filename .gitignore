@@ -1,0 +1,11 @@
+# 构建产物
+*.app/
+build/
+*.icns
+*.iconset/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
